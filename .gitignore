@@ -1,0 +1,6 @@
+data/
+results/quick/
+__pycache__/
+.DS_Store
+project (3).pdf
+.vscode/

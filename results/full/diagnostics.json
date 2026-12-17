@@ -1,0 +1,110 @@
+{
+  "data": {
+    "train": {
+      "hands": 8000,
+      "reached_river": 7729,
+      "three_way": 5546
+    },
+    "val": {
+      "hands": 1000,
+      "reached_river": 960,
+      "three_way": 679
+    },
+    "test": {
+      "hands": 4000,
+      "reached_river": 3860,
+      "three_way": 2757
+    }
+  },
+  "q_states_visited": 144,
+  "parameter_selection": [
+    {
+      "alpha_min": 0.02,
+      "epsilon": 0.1,
+      "val_return": 10.960754136206234
+    },
+    {
+      "alpha_min": 0.02,
+      "epsilon": 0.2,
+      "val_return": 11.026548672566372
+    },
+    {
+      "alpha_min": 0.005,
+      "epsilon": 0.1,
+      "val_return": 11.009619084263178
+    },
+    {
+      "alpha_min": 0.005,
+      "epsilon": 0.2,
+      "val_return": 10.998076183147365
+    }
+  ],
+  "selected": {
+    "alpha_min": 0.02,
+    "epsilon": 0.2
+  },
+  "fixed_val_return": 9.996921893035783,
+  "policy_disagreement_rate": 0.4324364872974595,
+  "policy_disagreement_counts": {
+    "check->check": 6917,
+    "call->fold": 4045,
+    "raise->check": 2340,
+    "raise->raise": 2989,
+    "fold->fold": 813,
+    "call->raise": 438,
+    "check->raise": 1230,
+    "call->call": 630,
+    "raise->call": 468,
+    "raise->fold": 126
+  },
+  "decisions_checked": 19996,
+  "share_of_rollouts_where_agent_acts_again": {
+    "search_fixed_10": 0.30770529871226515,
+    "search_learned_10": 0.3110208344396651,
+    "search_fixed_action_10": 0.3550485402241416,
+    "search_learned_action_10": 0.35663392678171185,
+    "search_fixed_50": 0.3053866556439668,
+    "search_learned_50": 0.3088626061584953,
+    "search_fixed_action_50": 0.355312155775859,
+    "search_learned_action_50": 0.35701243749198613,
+    "search_fixed_200": 0.3051345734357019,
+    "search_learned_200": 0.3082987271625249,
+    "search_fixed_action_200": 0.35506400809644717,
+    "search_learned_action_200": 0.35664491959064326
+  },
+  "real_play_share_with_2plus_agent_decisions": 0.34695046291877446,
+  "action_sampling_tries_per_hand": {
+    "search_fixed_action_10": 2.0576472274991935,
+    "search_learned_action_10": 2.0461007591442373,
+    "search_fixed_action_50": 2.0610181714326514,
+    "search_learned_action_50": 2.0501216757741347,
+    "search_fixed_action_200": 2.0598638618277842,
+    "search_learned_action_200": 2.0498530748808963
+  },
+  "action_sampling_fallbacks": {
+    "search_fixed_action_10": 0,
+    "search_learned_action_10": 0,
+    "search_fixed_action_50": 0,
+    "search_learned_action_50": 0,
+    "search_fixed_action_200": 0,
+    "search_learned_action_200": 0
+  },
+  "q_learning_seeds": [
+    {
+      "seed": 0,
+      "qlearning_vs_fixed": 0.9894099257992812,
+      "ci95": 0.07369735141327849
+    },
+    {
+      "seed": 1,
+      "qlearning_vs_fixed": 0.8397564093701284,
+      "ci95": 0.10159831184999514
+    },
+    {
+      "seed": 2,
+      "qlearning_vs_fixed": 0.8851840946127758,
+      "ci95": 0.10815620877357467
+    }
+  ],
+  "runtime_minutes": 8.126307284832
+}
